@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contect page</title>
+
+    <!--font icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <!--header-->
+    <header class="navbar">
+    <div class="logo"><img src="/assetes/logo.png" alt=""></div>
+ <label for="menu1" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
+
+   
+    
+    <nav class="links">
+        <a href="./index.html">Home</a>
+        <a href="./about.html">About</a>
+        <a href="./service.html">Services</a>
+        <a href="./contect.html">Contact</a>
+    </nav>
+
+    <button>Donation</button>
+</header>
+
+ <!--header end-->
+
+
+
+
+    <!--form start-->
+
+<section class="booking-section" id="booking">
+    <div class="booking-heading">
+        <span>BOOK YOUR SERVICE</span>
+        <h2>Make A Booking</h2>
+        <p>Fill in the details below to book your service.</p>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" id="customerName" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" id="customerPhone" placeholder="03XXXXXXXXX" pattern="03[0-9]{9}" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Select Area</label>
+                <select id="customerArea" required>
+                    <option value="">Choose your area</option>
+                    <option>North Nazimabad</option>
+                    <option>Nazimabad</option>
+                    <option>Gulshan-e-Iqbal</option>
+                    <option>North Karachi</option>
+                    <option>Saddar</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Select Date</label>
+                <input type="date" id="bookingDate" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Time Slot</label>
+            <select id="bookingTime" required>
+                <option value="">Choose time slot</option>
+                <option>09:00 AM - 11:00 AM</option>
+                <option>11:00 AM - 01:00 PM</option>
+                <option>02:00 PM - 04:00 PM</option>
+                <option>04:00 PM - 06:00 PM</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Additional Notes</label>
+            <textarea id="bookingNotes" placeholder="Write your requirements..."></textarea>
+        </div>
+
+        <p id="formMessage"></p>
+
+        <button type="submit" class="booking-btn">
+            Confirm Booking
+        </button>
+
+    </form>
+</section>
+ <!--form  end-->
+
+
+
+
+ <!--footer start-->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <div class="footer-logo">
+                <img src="assetes/logo.png" alt="Sahulat Logo">
+                <h2>Sahulat</h2>
+            </div>
+
+            <p>
+                Your trusted platform to find reliable home,
+                health and educational services with ease.
+            </p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Providers</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Our Services</h3>
+            <ul>
+                <li><a href="#">Home Services</a></li>
+                <li><a href="#">Health</a></li>
+                <li><a href="#">Bills & Top-ups</a></li>
+                <li><a href="#">Education</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+
+            <p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p>
+            <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+            <p><i class="fa-solid fa-envelope"></i> info@sahulat.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Sahulat. All Rights Reserved.</p>
+    </div>
+
+</footer>
+
+ <!--footer end-->
+
+</body>
+</html>
